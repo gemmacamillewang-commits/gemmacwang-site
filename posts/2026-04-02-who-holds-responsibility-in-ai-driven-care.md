@@ -3,11 +3,12 @@ title: Who Holds Responsibility in AI-Driven Care?
 date: 2026-04-02
 category: AI & Aging
 type: Essay
-excerpt: AI can make care faster and more accurate — but whether it makes care more equitable depends on how these systems are built, tested, and distributed.
+excerpt: >-
+  AI can make care faster and more accurate — but whether it makes care more
+  equitable depends on how these systems are built, tested, and distributed.
 image: images/article-ai.webp
-featured: true
+featured: false
 ---
-
 Artificial intelligence is often presented as a way to make health care faster and more accurate. Whether it also makes care more equitable will depend on how these systems are developed, tested, and distributed.
 
 One major concern is data representation. AI models learn from existing health data, which may underrepresent certain racial, socioeconomic, linguistic, and age groups. Historical data can also reflect disparities already embedded in the health care system. If a model treats those patterns as objective, it may reproduce them in its predictions rather than correct them.
