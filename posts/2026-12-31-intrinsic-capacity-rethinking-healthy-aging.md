@@ -7,8 +7,7 @@ excerpt: >-
   Two people of the same age with the same number of chronic conditions may have
   vastly different experiences of aging. How, then, can we develop a metric that
   more accurately captures an individual's health as they age?
-image: images/26well-intrinsic-capacity-image-articlelarge-1.png
-credit: The New York Times
+image: images/intrinsic-capacity-cover.png
 featured: true
 ---
 Two people of the same age with the same number of chronic conditions may have vastly different experiences of aging. How, then, can we develop a metric that more accurately captures an individual's health as they age?

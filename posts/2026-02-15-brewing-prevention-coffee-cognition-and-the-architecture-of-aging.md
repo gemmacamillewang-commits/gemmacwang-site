@@ -15,7 +15,7 @@ For many people, coffee is already part of the morning routine, but new research
 
 Researchers analyzed data from more than 130,000 participants in the Nurses' Health Study and Health Professionals Follow-Up Study, some of whom were followed for up to 43 years. Their results demonstrated that participants with the highest intake of caffeinated coffee had an 18 percent lower risk of developing dementia than those who drank little or none. They also reported less subjective cognitive decline, and some performed better on objective measures of cognitive function.
 
-The strongest benefits appeared among people drinking two to three cups of caffeinated coffee or one to two cups of tea per day. Decaffeinated coffee was not associated with the same outcomes, suggesting caffeine itself may play fundamental role in this effect, while the article noted that coffee and tea also contain polyphenols and other compounds that may reduce inflammation and cellular damage.
+The strongest benefits appeared among people drinking two to three cups of caffeinated coffee or one to two cups of tea per day. Decaffeinated coffee was not associated with the same outcomes, suggesting caffeine itself may play a fundamental role in this effect, while the article noted that coffee and tea also contain polyphenols and other compounds that may reduce inflammation and cellular damage.
 
 Still, the findings do not prove that coffee prevents dementia: this was an observational study, meaning coffee consumption may be connected to other lifestyle or health factors that influence cognitive aging. The researchers also emphasized that the effect was relatively small.
 
