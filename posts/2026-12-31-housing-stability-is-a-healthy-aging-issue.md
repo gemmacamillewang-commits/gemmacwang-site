@@ -1,6 +1,6 @@
 ---
 title: Housing Stability Is a Healthy Aging Issue
-date: 2026-12-31
+date: 2026-09-20
 category: Policy
 type: Field Note
 excerpt: >-
