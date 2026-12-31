@@ -1,0 +1,39 @@
+# Settings for the browser editor (app.pagescms.org)
+media:
+  input: images
+  output: images
+  rename: safe
+  extensions: [jpg, jpeg, png, webp, gif]
+
+content:
+  - name: posts
+    label: Blog posts
+    type: collection
+    path: posts
+    filename: '{year}-{month}-{day}-{primary}.md'
+    view:
+      fields: [title, date, category, featured]
+      primary: title
+      sort: [date, title]
+      default:
+        sort: date
+        order: desc
+    fields:
+      - { name: title, label: Title, type: string, required: true }
+      - { name: date, label: Date, type: date, required: true }
+      - name: category
+        label: Category
+        type: select
+        required: true
+        options:
+          values: ["AI & Aging", "Leadership", "Neuroscience", "Policy", "Research", "Science", "Service", "The Melody Project"]
+      - name: type
+        label: Type
+        type: select
+        options:
+          values: ["Essay", "Field Note", "Learning", "Origins", "Interview"]
+      - { name: excerpt, label: "Summary (shows on the cards)", type: text, required: true }
+      - { name: image, label: Cover photo, type: image }
+      - { name: credit, label: Photo credit, type: string }
+      - { name: featured, label: Feature on the homepage, type: boolean, default: false }
+      - { name: body, label: Post, type: rich-text }

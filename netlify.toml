@@ -1,0 +1,4 @@
+# Netlify builds the blog every time something changes
+[build]
+  command = "node build.js"
+  publish = "."

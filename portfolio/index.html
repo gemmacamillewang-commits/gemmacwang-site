@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" type="image/png" href="data:image/png;base64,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">
+<title>Portfolio — Gemma Wang</title>
+<meta name="description" content="Gemma Wang's hands-on project portfolio: hand-piped buttercream cakes and research projects.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ivory:#F8F4EE;
+  --paper:#FFFDFA;
+  --ink:#2E252B;
+  --ink-soft:#6B5F66;
+  --berry:#8C4A5C;
+  --rose:#D9BDB9;
+  --sage:#A7B29C;
+  --navy:#1F2A40;
+  --line:#E6DDD3;
+  --serif:"Plus Jakarta Sans",system-ui,-apple-system,sans-serif;
+  --sans:"Plus Jakarta Sans",system-ui,-apple-system,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--ivory);color:var(--ink);font-family:var(--sans);font-size:17px;line-height:1.65;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;text-align:left}
+.wrap{max-width:1100px;margin:0 auto;padding:0 28px}
+:focus-visible{outline:2px solid var(--berry);outline-offset:4px}
+
+/* header */
+.actions{display:flex;gap:10px;flex-wrap:wrap;justify-content:flex-end}
+.top{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:26px}
+.name{font-family:var(--serif);font-size:20px;font-weight:600;letter-spacing:-.01em}
+.pill{display:inline-flex;align-items:center;gap:8px;font-weight:500;font-size:14.5px;border-radius:40px;padding:10px 22px;border:1px solid var(--ink);transition:background .2s,color .2s,border-color .2s}
+.pill:hover{background:var(--ink);color:var(--paper)}
+.title{text-align:center;padding:60px 0 40px}
+.title h1{font-family:var(--serif);font-weight:700;font-size:clamp(46px,7vw,84px);line-height:1.05;letter-spacing:-.035em;color:var(--berry)}
+.title p{margin:16px auto 0;max-width:62ch;font-size:17px;color:var(--ink-soft)}
+
+/* section switcher */
+.tabs{display:flex;justify-content:center;gap:44px;border-bottom:1px solid var(--line)}
+.tab{font-family:var(--serif);font-weight:600;font-size:19px;padding:12px 4px 14px;color:var(--ink-soft);border-bottom:2px solid transparent;margin-bottom:-1px;transition:color .2s,border-color .2s}
+.tab:hover{color:var(--ink)}
+.tab[aria-selected="true"]{color:var(--ink);border-bottom-color:var(--berry)}
+.panel[hidden]{display:none}
+
+.head{padding:34px 0 0;text-align:center}
+.head h2{font-family:var(--serif);font-weight:700;font-size:clamp(28px,3.6vw,38px);line-height:1.15;letter-spacing:-.02em}
+.head p{margin:0 auto;max-width:64ch;font-size:17px;color:var(--ink-soft)}
+.head .pill{margin-top:24px}
+
+/* cake gallery */
+.gallery{display:flex;flex-wrap:wrap;justify-content:center;gap:26px;padding:34px 0 52px}
+.card{display:block;flex:0 0 calc((100% - 52px) / 3);min-width:0;border-radius:14px;transition:transform .3s ease}
+.card .print{display:block;background:var(--paper);padding:8px;border:1px solid var(--line);border-radius:14px;box-shadow:0 14px 30px -24px rgba(46,37,43,.5);transition:box-shadow .3s ease}
+.card .frame{display:block;aspect-ratio:4/5;overflow:hidden;border-radius:8px;background:#EDE6DD}
+.card img{width:100%;height:100%;object-fit:cover;object-position:var(--pos,50% 55%);transform:scale(var(--zoom,1));transform-origin:var(--origin,50% 50%)}
+.card:hover,.card:focus-visible{transform:translateY(-5px)}
+.card:hover .print{box-shadow:0 26px 40px -26px rgba(46,37,43,.55)}
+.card .cap{display:none}
+.more{display:flex;justify-content:center;padding:0 0 80px}
+
+/* research: compact project cards */
+.projects{max-width:780px;margin:0 auto;padding:40px 0 84px;display:grid;gap:18px}
+.project{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:28px 32px}
+.project h3{font-size:21px;font-weight:700;line-height:1.35;letter-spacing:-.015em;color:var(--navy)}
+.project .when{font-size:13.5px;color:var(--ink-soft);margin-top:6px}
+.project .where{font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--berry);margin-top:4px}
+.project ul{margin:14px 0 0 18px}
+.project li{font-size:15.5px;line-height:1.65;color:#3A3F4D;margin-top:6px}
+.project li::marker{color:var(--rose)}
+.project .inline{color:var(--berry);font-weight:600;text-decoration:underline;text-underline-offset:3px}
+.project .fine{font-size:13px;color:var(--ink-soft);margin-top:12px}
+.links{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.links a,.links span{font-size:13.5px;font-weight:600;border-radius:40px;padding:6px 15px}
+.links a{border:1px solid var(--navy);color:var(--navy);transition:background .2s,color .2s}
+.links a:hover{background:var(--navy);color:#fff}
+.links span{background:#F1ECE5;color:var(--ink-soft)}
+
+footer{border-top:1px solid var(--line);padding:28px 0 52px;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;font-size:14px;color:var(--ink-soft)}
+footer a{border-bottom:1px solid var(--rose)}
+
+/* pop-up */
+.lb{position:fixed;inset:0;z-index:50;display:none;align-items:center;justify-content:center;padding:28px;background:rgba(36,28,33,.84)}
+.lb.open{display:flex}
+.lb-inner{display:flex;max-width:100%;max-height:calc(100vh - 56px);background:var(--paper);border-radius:16px;overflow:hidden}
+.lb-img{display:flex;align-items:center;justify-content:center;min-width:0;min-height:0;background:var(--paper)}
+.lb-img img{display:block;width:auto;height:auto;max-width:min(720px,calc(100vw - 480px));max-height:min(760px,calc(100vh - 56px))}
+.lb-text{flex:0 0 400px;padding:34px 34px;overflow:auto;display:flex;flex-direction:column;justify-content:safe center}
+.lb-text p{font-size:16px;line-height:1.7}
+.lb-date{font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--berry);margin-bottom:12px}
+.lb-nav{display:flex;gap:12px;margin-top:30px}
+.lb-close{position:absolute;top:16px;right:20px;z-index:2;width:42px;height:42px;border-radius:50%;background:var(--paper);display:flex;align-items:center;justify-content:center;font-size:22px;line-height:1;text-align:center}
+
+@media (max-width:900px){
+  .gallery{gap:18px}
+  .card{flex-basis:calc((100% - 18px) / 2)}
+  .lb-inner{flex-direction:column;overflow:auto}
+  .lb-img img{max-width:100%;max-height:55vh}
+  .lb-text{flex:none;overflow:visible}
+}
+@media (max-width:560px){
+  .wrap{padding:0 18px}
+  .card{flex-basis:100%}
+  .project{padding:22px 20px}
+  .lb{padding:12px}
+  .lb-text{padding:26px 22px}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .card,.card .print,.pill,.tab{transition:none}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <div class="top">
+      <a class="name" href="/">Gemma Wang</a>
+      <div class="actions"><a class="pill" href="/">&larr; Main site</a><a class="pill" href="mailto:gemma@themelodyproject.org">Get in touch</a></div>
+    </div>
+    <div class="title">
+      <h1>Portfolio</h1>
+      <p>From debugging pipelines to piping buttercream roses, I love finding the creative side of everything I make.</p>
+    </div>
+  </div>
+</header>
+
+<div class="wrap">
+  <nav class="tabs" role="tablist" aria-label="Portfolio sections">
+    <button class="tab" type="button" role="tab" id="tab-cakes" aria-controls="cakes-panel" aria-selected="true">Cakes</button>
+    <button class="tab" type="button" role="tab" id="tab-research" aria-controls="research-panel" aria-selected="false">Research</button>
+  </nav>
+
+  <!-- ============ CAKES ============ -->
+  <main class="panel" id="cakes-panel" role="tabpanel" aria-labelledby="tab-cakes">
+    <div class="head">
+      <p>I’m a buttercream-certified cake decorator through NY Cake Academy and have been decorating cakes since 8th grade. I’ve always been drawn to hobbies that reward close attention to detail, and my love of Jane Austen led me to Lambeth-style cakes, whose intricate piping reminds me of the Regency gowns and grand manors that help define the characters in her novels.</p>
+    </div>
+
+    <div class="gallery">
+
+      <button class="card" type="button" data-date="May 2026" style="--pos:52% 55%">
+        <span class="print"><span class="frame"><img src="images/mothers-day.jpg" alt="A white buttercream Mother's Day cake with ruffle garlands, pink rosettes, and edible 3D butterflies and flowers" loading="lazy"></span></span>
+        <span class="cap">I made this cake for Mother's Day. At first it was just my own pink rosettes, but then I found a box of 3D edible butterflies and flowers in my decorating supplies and added a few, which gave the whole cake a depth it didn't have before. I'm proudest of the ruffle garlands, which are much harder than they look: you have to get buttercream to stick to the side of more buttercream without it slipping down, and the garland has to look even no matter which way you rotate the cake. I redid them too many times to count, though luckily you can't tell.</span>
+      </button>
+
+      <button class="card" type="button" data-date="July 2024">
+        <span class="print"><span class="frame"><img src="images/rose-cupcakes.webp" alt="Seven cupcakes topped with piped buttercream roses and dahlias in red, coral, white, and peach" loading="lazy"></span></span>
+        <span class="cap">I made these just because, since I usually stick to cakes. It took a lot of practice to get seven presentable ones. I'm proudest of the large rose petals: each layer of frosting is so thin that the angle of my wrist and the piping bag decides whether it holds, and the petals mush into each other easily.</span>
+      </button>
+
+      <button class="card" type="button" data-date="September 2025">
+        <span class="print"><span class="frame"><img src="images/palette-knife-florals.webp" alt="A cream cake topped with painted pink buttercream flowers and green leaves, with a pink piped border" loading="lazy"></span></span>
+        <span class="cap">I made this one for my church's coffee hour, as a move away from the Lambeth style toward what I like to call a Monet-style look. With no ruffles or garlands to cover mistakes, the white base had to be perfectly smooth and bubble-free, and that was the hardest part. I'm proudest of the flowers on top, which are mostly flat but still have real depth.</span>
+      </button>
+
+      <button class="card" type="button" data-date="March 2025">
+        <span class="print"><span class="frame"><img src="images/grandpas-70th.webp" alt="A blue 'happy birthday' cake with cream piped borders and three gold candles" loading="lazy"></span></span>
+        <span class="cap">I made this cake for my grandpa's 70th birthday. Unfortunately, I ran out of my homemade Swiss meringue buttercream partway through and, after a brief breakdown, finished with store-bought, which holds fine detail poorly and was melting as I piped. The piping held anyway.</span>
+      </button>
+
+      <button class="card" type="button" data-date="July 2024" style="--pos:51% 50%">
+        <span class="print"><span class="frame"><img src="images/own-15th.jpg" alt="A heart-shaped cake with ombré pink shell borders, a gold 15 candle, and cherries dipped in edible glitter" loading="lazy"></span></span>
+        <span class="cap">I made this for my own 15th birthday. I loved the color palette, and dipping the maraschino cherries in edible glitter was my favorite part. The swoops came out a little wobbly, though you can't tell from the photo.</span>
+      </button>
+
+      <button class="card" type="button" data-date="July 2024">
+        <span class="print"><span class="frame"><img src="images/chrysanthemum-cupcakes.jpg" alt="Six cupcakes with piped peach chrysanthemums and orange lilies on green buttercream leaves" loading="lazy"></span></span>
+        <span class="cap">I made these for fun and tried to keep one cohesive color palette. It was summer, so the frosting was starting to melt, but every delicate chrysanthemum petal still held its shape.</span>
+      </button>
+
+      <button class="card" type="button" data-date="October 2024" style="--pos:50% 50%">
+        <span class="print"><span class="frame"><img src="images/first-cake.jpg" alt="A cream cake reading 'fifteen' in navy script, with navy ribbons, five tall candles, and a swirly piped border" loading="lazy"></span></span>
+        <span class="cap">This was the first cake I ever made for a friend's birthday, their 15th, and I'm proud of it for a lot of reasons. At some point I spilled a chunk of glitter across the top and had to spread it evenly, which you can't tell now. My favorite part is the swirly piped border around the top edge.</span>
+      </button>
+
+      <button class="card" type="button" data-date="December 2023">
+        <span class="print"><span class="frame"><img src="images/painted-flowers.jpg" alt="A white cake with pink and gray-green palette-knife buttercream flowers and small pearls" loading="lazy"></span></span>
+        <span class="cap">I made this for my church's coffee hour too. It's not my favorite style, but I love how it looks like a painting, and I'm proudest of the flowers on top.</span>
+      </button>
+
+      <button class="card" type="button" data-date="May 2026" style="--pos:50% 66%;--zoom:1.35;--origin:50% 76%">
+        <span class="print"><span class="frame"><img src="images/first-two-tier.jpg" alt="A two-tier peach cake with cream piped garlands, swags, pearls, and ruffled borders" loading="lazy"></span></span>
+        <span class="cap">I made this as practice, and it was my first time making two layers. I didn't have two different pan sizes, so I cut one cake down to get a smaller diameter for the top tier. Keeping the garlands and swoops even was the hardest part, but I'm proud of getting both layers to work.</span>
+      </button>
+
+      <button class="card" type="button" data-date="April 2025">
+        <span class="print"><span class="frame"><img src="images/twins-birthday.webp" alt="A pink 'happy birthday' cake with cream borders and piped floral medallions on the side, next to a bouquet of pink roses" loading="lazy"></span></span>
+        <span class="cap">I made this for my sisters' birthday. The floral emblems on the side were an impulse, because most of my cakes have been more Lambeth-style. Each circle had to be symmetrical and centered, with very little vertical space to work in, and since it was my first time, I'm pretty proud of how they turned out.</span>
+      </button>
+
+      <button class="card" type="button" data-date="September 2026" style="--pos:50% 48%">
+        <span class="print"><span class="frame"><img src="images/labor-day-cake.jpg" alt="A cake topped with piped cream dollops, strawberries, raspberries, orange slices, and flowers" loading="lazy"></span></span>
+        <span class="cap">I made this cake over Labor Day weekend as a nod to the last days of summer, alongside some of my friends. It's different from my usual cakes, but it was a lot of fun to make with friends.</span>
+      </button>
+
+    </div>
+
+    <div class="more">
+      <a class="pill" href="https://www.instagram.com/cakesbygemmaw/" target="_blank" rel="noopener">See more on Instagram &nearr;</a>
+    </div>
+  </main>
+
+  <!-- ============ RESEARCH ============ -->
+  <section class="panel" id="research-panel" role="tabpanel" aria-labelledby="tab-research" hidden>
+    <div class="projects">
+
+      <article class="project">
+        <h3>Projected Medicare Savings from Reducing Subjective Isolation</h3>
+        <div class="when">Winter 2025 &ndash; Present</div>
+        <div class="where">Independent research &middot; Computational health policy</div>
+        <ul>
+          <li>Built a five-item subjective isolation score from National Health and Aging Trends Study data and modeled hospital stays and falls with survey-weighted regression.</li>
+          <li>Translated the estimates into per-person savings across intervention scenarios, projected up to 10 years with sensitivity analyses and Monte Carlo simulation.</li>
+        </ul>
+        <div class="links"><a href="https://github.com/gemmacamillewang-commits/medicare-isolation-roi/blob/main/medicare-isolation-roi/stata/isolation_models.do" target="_blank" rel="noopener">Stata code &nearr;</a><a href="https://github.com/gemmacamillewang-commits/medicare-isolation-roi/blob/main/medicare-isolation-roi/python/roi_calculations.ipynb" target="_blank" rel="noopener">Python notebook &nearr;</a><a href="https://github.com/gemmacamillewang-commits/medicare-isolation-roi" target="_blank" rel="noopener">Repository &nearr;</a></div>
+      </article>
+
+      <article class="project">
+        <h3>Microarousal Detector for Human Sleep EEG</h3>
+        <div class="when">Summer 2026 &ndash; Present</div>
+        <div class="where">Buzs&aacute;ki Lab &middot; NYU Grossman School of Medicine</div>
+        <ul>
+          <li>Built a Python detector for microarousals, brief 3&ndash;15 second shifts to faster brain activity during sleep.</li>
+          <li>Combines theta, alpha, and &gt;16 Hz activity and flags bursts above a baseline set separately for NREM and REM sleep.</li>
+          <li>Checked detections against chin muscle recordings (EMG), which are separate from the brain signal the detector reads.</li>
+          <li>Conducted under Danielle Beam, MD/PhD candidate.</li>
+        </ul>
+        <div class="links"><a href="https://github.com/gemmacamillewang-commits/sleep-microarousal-detector/blob/main/microarousal_detector.ipynb" target="_blank" rel="noopener">Python notebook &nearr;</a><a href="https://github.com/gemmacamillewang-commits/sleep-microarousal-detector" target="_blank" rel="noopener">Repository &nearr;</a></div>
+      </article>
+
+      <article class="project">
+        <h3>Evaluating The Melody Project</h3>
+        <div class="when">Spring 2026 &ndash; Present</div>
+        <div class="where">The Melody Project &middot; Quantitative program evaluation</div>
+        <ul>
+          <li>Participant evaluation of my intergenerational nonprofit, <a class="inline" href="https://www.themelodyproject.org" target="_blank" rel="noopener">The Melody Project</a>, covering loneliness, sense of purpose, and well-being.</li>
+          <li>Winner of the international 2026 Measuring Impact Award from <a class="inline" href="https://generationsworkingtogether.org/news/excellence-award-2026-winners" target="_blank" rel="noopener">Generations Working Together</a>.</li>
+          <li>Developed with the mentorship of The Melody Project&rsquo;s <a class="inline" href="https://themelodyproject.org/advisory-board" target="_blank" rel="noopener">advisory board members</a>.</li>
+          <li>Measures: UCLA 3-Item Loneliness Scale (Hughes et al., 2004), a two-item subset of the Loyola Generativity Scale (McAdams &amp; de St. Aubin, 1992), and the Subjective Happiness Scale (Lyubomirsky &amp; Lepper, 1999).</li>
+        </ul>
+        <div class="links"><a href="https://themelodyproject.org/why-it-matters" target="_blank" rel="noopener">Evaluation on our website &nearr;</a><a href="https://academic.oup.com/innovateage/article/9/Supplement_2/igaf122.3861/8410355" target="_blank" rel="noopener">Innovation in Aging supplement &nearr;</a></div>
+        <p class="fine">The supplement gives an overview of the evaluation plan, not the exact evaluation questions.</p>
+      </article>
+
+      <article class="project">
+        <h3>Gene Expression and Hypermethylation in <em>C. elegans</em></h3>
+        <div class="when">Summer 2025</div>
+        <div class="where">UCSB Summer Research Academies &middot; Computational genomics</div>
+        <ul>
+          <li>Alongside my research team, explored the differential expression of a gene candidate in two <em>C. elegans</em> isolates and its effects on hypermethylation.</li>
+          <li>Supervised by PhD candidate Samantha Fiallo.</li>
+        </ul>
+        <div class="links"><span>Code not public: UCSB SRA intellectual property</span></div>
+      </article>
+
+    </div>
+  </section>
+
+  <footer>
+    <span>© 2026 Gemma Wang</span>
+    <a href="/">gemmacwang.com</a>
+  </footer>
+</div>
+
+<!-- pop-up -->
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Cake photo and description" aria-hidden="true">
+  <button class="lb-close" id="lb-close" type="button" aria-label="Close">&times;</button>
+  <div class="lb-inner">
+    <div class="lb-img"><img id="lb-img" src="" alt=""></div>
+    <div class="lb-text">
+      <div class="lb-date" id="lb-date"></div>
+      <p id="lb-cap"></p>
+      <div class="lb-nav">
+        <button class="pill" type="button" id="lb-prev">&larr; Prev</button>
+        <button class="pill" type="button" id="lb-next">Next &rarr;</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  /* section switcher: #research links straight to the research side */
+  var tabs = {cakes: document.getElementById('tab-cakes'), research: document.getElementById('tab-research')};
+  var panels = {cakes: document.getElementById('cakes-panel'), research: document.getElementById('research-panel')};
+  function select(name){
+    Object.keys(tabs).forEach(function(k){
+      tabs[k].setAttribute('aria-selected', String(k === name));
+      panels[k].hidden = k !== name;
+    });
+  }
+  Object.keys(tabs).forEach(function(k){
+    tabs[k].addEventListener('click', function(){
+      select(k);
+      try { history.replaceState(null, '', '#' + k); } catch (e) {}
+    });
+  });
+  function fromHash(){ select(location.hash === '#research' ? 'research' : 'cakes'); }
+  window.addEventListener('hashchange', fromHash);
+  fromHash();
+
+  /* pop-up */
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.card'));
+  var lb = document.getElementById('lb');
+  var img = document.getElementById('lb-img');
+  var cap = document.getElementById('lb-cap');
+  var idx = 0, lastFocus = null;
+
+  function show(i){
+    idx = (i + cards.length) % cards.length;
+    var c = cards[idx], im = c.querySelector('img');
+    img.src = im.getAttribute('src');
+    img.alt = im.getAttribute('alt');
+    cap.textContent = c.querySelector('.cap').textContent;
+    document.getElementById('lb-date').textContent = c.dataset.date || '';
+  }
+  function open(i){
+    lastFocus = document.activeElement;
+    show(i);
+    lb.classList.add('open');
+    lb.setAttribute('aria-hidden','false');
+    document.body.style.overflow = 'hidden';
+    document.getElementById('lb-close').focus();
+  }
+  function close(){
+    lb.classList.remove('open');
+    lb.setAttribute('aria-hidden','true');
+    document.body.style.overflow = '';
+    if (lastFocus) lastFocus.focus();
+  }
+  cards.forEach(function(c, i){ c.addEventListener('click', function(){ open(i); }); });
+  document.getElementById('lb-close').addEventListener('click', close);
+  document.getElementById('lb-prev').addEventListener('click', function(){ show(idx - 1); });
+  document.getElementById('lb-next').addEventListener('click', function(){ show(idx + 1); });
+  lb.addEventListener('click', function(e){ if (e.target === lb) close(); });
+  document.addEventListener('keydown', function(e){
+    if (!lb.classList.contains('open')) return;
+    if (e.key === 'Escape') close();
+    else if (e.key === 'ArrowLeft') show(idx - 1);
+    else if (e.key === 'ArrowRight') show(idx + 1);
+  });
+})();
+</script>
+</body>
+</html>
