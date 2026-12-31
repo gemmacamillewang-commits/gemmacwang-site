@@ -6,7 +6,7 @@ type: Field Note
 excerpt: >-
   "I don't expect my grandchildren to experience dementia" - what would it take
   to foster a future without dementia?
-image: images/img-4987.jpeg
+image: images/8eb931d1-e7ee-4af4-af13-435c01b1b46c-1-105-c.jpeg
 credit: The Melody Project
 featured: false
 ---
