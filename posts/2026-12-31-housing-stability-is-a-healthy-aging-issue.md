@@ -7,7 +7,7 @@ excerpt: >-
   On September 18, I submitted written testimony to the New York City Council
   for a joint hearing on the Senior Citizen Rent Increase Exemption (SCRIE) and
   Disability Rent Increase Exemption (DRIE) programs.
-image: images/gsa-2026-1.jpg
+image: images/gettyimages-1737291285-crop.png
 featured: true
 ---
 On September 18, I submitted written testimony to the New York City Council for a joint hearing on the Senior Citizen Rent Increase Exemption (SCRIE) and Disability Rent Increase Exemption (DRIE) programs.
